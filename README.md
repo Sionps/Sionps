@@ -15,7 +15,8 @@ Backend & DevSecOps-focused developer. I like building APIs and the infrastructu
 
 | Project | What it shows |
 |---|---|
-| [**PocketLinks**](https://github.com/Sionps/PocketLinks) | Bun + Elysia API, Next.js, PostgreSQL. Hardened Docker images, Compose with one-shot migrations, CI that scans secrets and images and fails on fixable CRITICAL CVEs. Live on Vercel + Neon. |
+| [**PocketLinks**](https://github.com/Sionps/PocketLinks) | Bun + Elysia API, Next.js, PostgreSQL. Hardened Docker images, Compose with one-shot migrations, CI that scans secrets and images and fails on fixable CRITICAL CVEs. [Live](https://pocketlinks.vercel.app) on Vercel + Neon. |
+| [**Noir SQL Mystery**](https://github.com/Sionps/noir-sql-mystery) | Detective game solved by writing SQL queries (Next.js). [Play it](https://noir-sql-mystery.vercel.app). |
 | [**Lowest Carbon**](https://github.com/Sionps/lowest_carbon_core_backend) | Multi-service system: core API (Bun/Elysia/Prisma), AI service (Python) and Next.js frontend, each containerised. |
 | **Class scheduling system** *(team project, private)* | 4-person university project: Express + Prisma API (router → service → repo layers), PostgreSQL, vanilla JS frontend, nginx reverse proxy with TLS, Docker, deployed on a university Linux VM. |
 
